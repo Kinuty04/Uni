@@ -1,6 +1,6 @@
 
 
-#-----------Librerie------------
+#-----------Libraries------------
 
 
 import numpy as np
